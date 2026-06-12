@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>SearchMesh</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="logo">SearchMesh</h1>
+
+      <p class="subtitle">Search Once. Explore Everywhere.</p>
+
+      <input
+        id="searchInput"
+        class="search-box"
+        placeholder="Search anything..."
+      />
+
+      <div class="pack-container">
+        <button class="pack-btn active" data-pack="developer">Developer</button>
+
+        <button class="pack-btn" data-pack="research">Research</button>
+
+        <button class="pack-btn" data-pack="ai">AI</button>
+      </div>
+
+      <div class="engines" id="engines"></div>
+
+      <button id="searchAll" class="search-all">🚀 Search All</button>
+
+      <div class="actions">
+        <button id="saveFavorite" class="action-btn">⭐ Save Search</button>
+
+        <button id="themeToggle" class="action-btn">🌙 Theme</button>
+      </div>
+
+      <div class="section">
+        <h3>
+          Recent Searches
+          <button id="clearHistory">Clear</button>
+        </h3>
+        <div id="historyList"></div>
+      </div>
+
+      <div class="section">
+        <h3>
+          Favorites
+          <button id="clearFavorites">Clear</button>
+        </h3>
+        <div id="favoriteList"></div>
+      </div>
+
+      <div class="section">
+        <h3>Top Engines</h3>
+        <div id="statsList"></div>
+      </div>
+    </div>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <h2>Open Search Pack</h2>
+
+        <p>This will open multiple tabs.</p>
+
+        <div class="modal-buttons">
+          <button id="cancelModal">Cancel</button>
+
+          <button id="confirmModal">Open Tabs</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
